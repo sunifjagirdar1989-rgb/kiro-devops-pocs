@@ -1,0 +1,13 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+__pycache__/
+*.pyc
+.venv/
+.env
+*.pem
+*.key
+mcp.json
+!mcp.json.example
