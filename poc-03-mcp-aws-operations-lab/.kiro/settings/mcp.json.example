@@ -1,0 +1,29 @@
+{
+  "_comment": "EXAMPLE ONLY. Copy to mcp.json (git-ignored). Use your own profile/role. Prefer read-only roles; never paste long-lived access keys here.",
+  "mcpServers": {
+    "aws-readonly": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-api-mcp-server@latest"
+      ],
+      "env": {
+        "AWS_PROFILE": "<your-readonly-profile>",
+        "AWS_REGION": "ap-south-1",
+        "READ_OPERATIONS_ONLY": "true"
+      },
+      "disabled": false,
+      "autoApprove": [
+        "aws___call_aws_readonly"
+      ]
+    },
+    "aws-docs": {
+      "command": "uvx",
+      "args": [
+        "awslabs.aws-documentation-mcp-server@latest"
+      ],
+      "env": {},
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
