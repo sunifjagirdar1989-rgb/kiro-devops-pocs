@@ -1,0 +1,11 @@
+{
+  "_comment": "Example Kiro agent hook. Adapt trigger/action field names to your Kiro version; the script is the source of truth.",
+  "name": "pr-guardrails",
+  "description": "Run deterministic PR/security checks when files are saved and before commit preparation.",
+  "trigger": { "type": "file_saved", "patterns": ["**/*.tf", "**/*.yml", "**/*.yaml", "**/*.py"] },
+  "action": {
+    "type": "run_command",
+    "command": "python3 poc-02-kiro-hooks-pr-security/scripts/pr_guardrails.py ${file}"
+  },
+  "on_failure": "report_findings_and_stop"
+}
